@@ -1,0 +1,101 @@
+{
+  "_note": "Truthful facts about me that did not fit on the one-page master resume. The tailoring engine may surface anything here (KB-rescue) but may NEVER invent anything outside this file or master.tex. Expand this over time — the richer it is, the shorter your 'gaps' list gets. Do not add anything you cannot defend in a live interview.",
+
+  "identity": {
+    "name": "Gopal Verma",
+    "title": "Backend / Systems Engineer",
+    "email": "vermagopal416@gmail.com",
+    "phone": "+91-7247305879",
+    "location": "Bhopal, India",
+    "graduation": "2026",
+    "school": "National Institute of Technology, Bhopal (NIT Bhopal), B.Tech CSE, CGPA 8.01/10",
+    "links": {
+      "github": "https://github.com/Gopalverma062",
+      "github_projects": "https://github.com/gopalverma416",
+      "linkedin": "https://www.linkedin.com/in/gopal-verma-754a5528a/",
+      "codeforces": "https://codeforces.com/profile/vermaGopal416",
+      "leetcode": "https://leetcode.com/u/GOPALverma416/"
+    },
+    "self_summary": "I build software across the stack — from database internals in C at AWS to full-stack products in React and Node. Happiest at the layer underneath: one protocol in, another out."
+  },
+
+  "competitive_programming": {
+    "codeforces": "Expert, max rating 1673",
+    "leetcode_rating": 1754,
+    "problems_solved": "900+ DSA problems across LeetCode and Codeforces (1500+ counting all practice)",
+    "strengths": ["data structures", "algorithms", "graphs", "dynamic programming", "greedy", "binary search"]
+  },
+
+  "experience": {
+    "aws": {
+      "role": "Software Development Engineer Intern",
+      "company": "Amazon Web Services (AWS)",
+      "dates": "Jan 2026 – Jun 2026",
+      "product": "Babelfish for Aurora PostgreSQL — the open-source layer that lets PostgreSQL speak SQL Server's TDS wire protocol and T-SQL",
+      "summary": "Shipped production features into the engine, with 10+ PRs merged upstream. Work centered on translating SQL Server semantics onto PostgreSQL internals: parse, map, rewrite.",
+      "tech": ["C", "C++", "PL/pgSQL", "PostgreSQL", "PostGIS", "TDS protocol", "T-SQL", "Linux", "GDB", "LLDB", "GiST indexes", "WKB/EWKB binary formats"],
+      "pull_requests": [
+        {"pr": 4860, "title": "Spatial index support", "detail": "Mapped T-SQL CREATE SPATIAL INDEX to PostgreSQL GiST via a query-rewriting layer injecting bounding-box pre-filters (ST_Expand); 40–320x faster than sequential scans, near-parity (1.2x) with native PostGIS."},
+        {"pr": 4719, "title": "MultiPoint & MultiLineString geometry types", "detail": "Implemented multi-geometry types with full T-SQL spatial method support via PL/pgSQL wrappers and a custom WKB-to-EWKB binary converter in C."},
+        {"pr": 4862, "title": "Multi-geometry follow-up", "detail": "Continued MultiPoint/MultiLineString support; merged after maintainer review."},
+        {"pr": 4681, "title": "Binary spatial parser fixes", "detail": "Fixed foundational bugs in the binary spatial parser (Figure/Shape layers), establishing the base for all multi-geometry types in the engine."},
+        {"pr": 4874, "title": "PostGIS compatibility + geography functions", "detail": "Root-caused a PostGIS version-compatibility bug via GDB/LLDB profiling on Linux, unblocking 16 geography functions; quantified 14–18% engine-wrapper overhead and shipped performance optimizations."}
+      ],
+      "pr_search_link": "https://github.com/babelfish-for-postgresql/babelfish_extensions/pulls?q=is%3Apr+author%3AGopalverma062+is%3Aclosed",
+      "concepts_worked_with": ["wire protocols", "query rewriting", "index internals", "spatial/GIS data", "binary serialization formats", "open-source contribution workflow", "code review with upstream maintainers", "performance profiling"]
+    },
+    "aligntogether": {
+      "role": "Software Development Engineer Intern",
+      "company": "Aligntogether Solutions",
+      "dates": "May 2025 – Jun 2025",
+      "detail": "Full-stack product engineering. Optimized Express.js REST endpoints and a React frontend for a product serving 5,000+ users; cut initial page load with route-based code splitting.",
+      "tech": ["React.js", "Node.js", "Express.js", "MySQL", "Firebase"]
+    }
+  },
+
+  "projects": [
+    {
+      "name": "NeoSearch",
+      "tagline": "Multithreaded search engine built from scratch",
+      "repo": "https://github.com/gopalverma416/NEO-SEARCH",
+      "detail": "Crawler, inverted indexer, and query engine, parallelized across threads to index 10,000+ documents. Trie-based autocomplete serving O(L) prefix queries. Exposed through a FastAPI backend with a React interface.",
+      "tech": ["C++", "STL", "Multithreading", "FastAPI", "React.js"]
+    },
+    {
+      "name": "Govind Jewellers",
+      "tagline": "Production full-stack e-commerce platform",
+      "repo": "https://github.com/gopalverma416/Govind",
+      "detail": "JWT + OAuth2 role-based authentication, real-time buyer–seller chat over WebSockets, and Razorpay/Stripe payments. Deployed on Vercel and Render with CI/CD.",
+      "tech": ["Node.js", "Express.js", "MongoDB", "React.js", "WebSockets", "Razorpay", "Stripe"]
+    },
+    {
+      "name": "MedPalm",
+      "tagline": "ML disease-prediction service",
+      "repo": "https://github.com/gopalverma416/medpalm",
+      "detail": "Ensemble disease-prediction models (Random Forest + XGBoost) reaching 92%+ accuracy, served through a FastAPI REST API with a React frontend.",
+      "tech": ["Python", "scikit-learn", "XGBoost", "FastAPI", "React.js"]
+    }
+  ],
+
+  "skills": {
+    "languages": ["C", "C++ (11/17, STL)", "Java", "Python", "TypeScript", "JavaScript", "SQL", "PL/pgSQL"],
+    "backend_systems": ["PostgreSQL", "PostGIS", "Redis", "Kafka", "JDBC", "Linux", "Multithreading", "Node.js", "FastAPI", "REST APIs", "WebSockets"],
+    "frontend_ml": ["React.js", "Next.js", "MongoDB", "MySQL", "scikit-learn", "XGBoost", "PyTorch"],
+    "devops_tools": ["Docker", "Kubernetes (basics)", "GitHub Actions", "CI/CD", "AWS", "Git", "GDB", "LLDB"],
+    "core_cs": ["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "System Design"]
+  },
+
+  "achievements_leadership": [
+    "Codeforces Expert (max rating 1673); 900+ DSA problems solved across LeetCode and Codeforces.",
+    "JEE Mains: 98.90 percentile among 1M+ candidates.",
+    "Top Finalist, ISTE Hackathon 2025.",
+    "Top 1,800 of 50,000+ teams, HackOn with Amazon Season 5.",
+    "PR Head, Toorynaad (NIT Bhopal cultural fest): raised Rs. 1.5L in sponsorships; led a 15+ member team for events with 2,000+ attendees. Demonstrates leadership, teamwork, and stakeholder communication."
+  ],
+
+  "preferences": {
+    "target_roles": ["Software Engineer", "Backend Engineer", "Systems Engineer", "SDE", "Full-stack Engineer"],
+    "open_to": "Any software engineering role. Strongest signal is low-level / backend / systems work, but has shipped full-stack across the whole stack.",
+    "availability": "Graduating 2026; open to full-time and internships."
+  }
+}

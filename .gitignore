@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Compile / run artifacts (keep the folder, ignore generated files)
+output/*.tex
+output/*.pdf
+output/*.md
+output/*.log
+output/*.aux
+!output/.gitkeep
+
+# tectonic cache
+.tectonic/

@@ -1,0 +1,27 @@
+Backend Software Engineer — Distributed Data Systems
+
+About the role
+We are building a high-throughput data platform and are looking for a backend
+engineer who is comfortable close to the metal. You will work on the storage and
+query layers, optimize hot paths, and contribute to our open-source components.
+
+Responsibilities
+- Design and implement backend services in C++ and/or Python
+- Work on database internals: indexing, query execution, and on-disk formats
+- Profile and optimize performance-critical code paths
+- Contribute to open-source projects and work through upstream code review
+- Build and maintain REST APIs consumed by internal and external clients
+
+Requirements
+- Strong data structures and algorithms fundamentals
+- Proficiency in C++ (modern C++11/17) and/or C
+- Experience with PostgreSQL or another relational database
+- Familiarity with multithreading and concurrent programming
+- Comfortable debugging with tools like GDB
+- Experience with Linux development environments
+
+Nice to have
+- Experience with spatial/GIS data or PostGIS
+- Prior open-source contributions with merged pull requests
+- Exposure to Redis or Kafka
+- Competitive programming background
